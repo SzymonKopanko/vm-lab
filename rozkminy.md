@@ -69,6 +69,31 @@ Na start najmniejszego oporu: **scrcpy** (nic nie instalujemy na telefonie)
 + **testy appek przez adb** jako naturalna rola. Termux i LLM — gdy przyjdzie
 ochota. Custom ROM — tylko jeśli G84 przestanie być telefonem codziennym.
 
+### G84 — wykonano 19.12 (scrcpy + testy appek)
+
+- **scrcpy 5.1** zainstalowany (portable): `C:\tools\scrcpy\scrcpy-win64-v5.1`
+  (zip z oficjalnego GitHub release, SHA256 zweryfikowany vs SHA256SUMS.txt).
+- **Test na żywo:** mirror działa — renderer direct3d11/d3d11va, tekstura
+  864×1920, sterowanie z okna PC. Jednorazowy przejściowy błąd encodera
+  (scrcpy sam narzucił ograniczenia i płynął dalej) — do obserwacji.
+- **Nasze appki na G84** (pomiar pm list packages):
+  - `pl.ecjo.app` — Ecjo
+  - `pl.tatarat.kotlin` — TATARAT
+  - `szymon.kop.training_journal_app` — dziennik treningowy
+  - `szymon.kop.brain_training` + `szymon.kop.brain_training.kotlin` — trening mózgu (dwie wersje?)
+  - `com.tuya.smart` — smart home (Tuya)
+  - brak: todo, Balanzd, gAIde (ten to plan), ideacheck/dropshipping (web)
+- **Skrypt:** `scripts/g84.ps1` — `-Info`, `-ListApps`, `-Scrcpy`,
+  `-Install <apk>`, `-Launch <pakiet>`, `-Logcat`.
+
+### Testy appek — pomysły na dalej (niezrobione)
+
+- [ ] Sprawdzić, czy `szymon.kop.brain_training` i `.kotlin` to celowo dwie
+      appki (stara + port?) — czy jedna do odinstalowania.
+- [ ] Instalacja świeżych buildów (todo, Balanzd-web?) przez `g84.ps1 -Install`.
+- [ ] logcat na żywo przy reprodukcji błędu w Ecjo/TATARAT (scrcpy + -Logcat).
+- [ ] scrcpy przez Wi-Fi (adb tcpip) — bez kabla.
+
 ## Następne kroki (bez dat, bez zobowiązań)
 
 - [ ] SSD 2 TB → D: (brama dla obu VM).
