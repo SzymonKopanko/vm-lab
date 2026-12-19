@@ -12,5 +12,6 @@ wyniki w `docs/`.
 | `docs/` | wyniki zadań Groka (`g01-hypervisor.md`, …) |
 | `scripts/` | skrypty pomocnicze (provisioning, start/stop VM) |
 | `zadania.md` | kolejka zadań zleconych Grok Build |
+| `rozkminy.md` | luźne plany i pytania otwarte (Linux VM, telefon G84) |
 
 Konwencje pracy opisuje [AGENTS.md](./AGENTS.md).
