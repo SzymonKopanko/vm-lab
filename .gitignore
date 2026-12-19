@@ -1,0 +1,14 @@
+# Obrazy VM i dyski — nie w repo
+*.iso
+*.vmdk
+*.vhdx
+*.qcow2
+*.vdi
+
+# Sekrety
+.env*
+*.key
+*.pem
+
+# Drobiazgi
+*.log
