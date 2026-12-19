@@ -54,6 +54,21 @@ Pytania otwarte (do ustalenia z użytkownikiem):
   własnych appek? coś innego?)
 - Rola: urządzenie testowe / plac zabaw / coś produkcyjnego?
 
+### Opcje na G84 — rozkmina 19.12 (użytkownik: „pokaż opcje")
+
+| Opcja | Sensowność na G84 | Uwagi |
+| --- | --- | --- |
+| Termux / Linux na telefonie | wysoka — 12 GB RAM, SD695 wystarcza na terminal, pakiety, ssh | brać z F-Droid (wersja z Play jest porzucona); Android 15 ogranicza procesy w tle; bez roota |
+| Dostęp do VM z telefonu | wysoka jako uzupełnienie | SSH/VNC z telefonu do maszyn na laptopie (Tailscale dla poza-domu) — sensowne, gdy VM staną |
+| Urządzenie testowe własnych appek | wysoka, naturalna | Ecjo/todo/dziennik są androidowe; adb już działa; ryzyko ~zero |
+| Custom ROM (LineageOS?) | niska-średnia | unlock bootloadera = reset telefonu, strata gwarancji; na telefonie codziennym odradzam; wsparcie dla G84 do sprawdzenia |
+| Lokalny LLM w kieszeni (llama.cpp w Termux, modele 1–3B) | eksperyment | SD695 mieli wolno, ale 12 GB RAM wystarczy na małe modele — spójne z wątkiem lokalnych LLM (imager/serwer) |
+| scrcpy — sterowanie telefonem z PC | przydatne od zaraz | działa przez adb, zero instalacji na telefonie; bonus przy testach appek |
+
+Na start najmniejszego oporu: **scrcpy** (nic nie instalujemy na telefonie)
++ **testy appek przez adb** jako naturalna rola. Termux i LLM — gdy przyjdzie
+ochota. Custom ROM — tylko jeśli G84 przestanie być telefonem codziennym.
+
 ## Następne kroki (bez dat, bez zobowiązań)
 
 - [ ] SSD 2 TB → D: (brama dla obu VM).
